@@ -13,12 +13,12 @@ a software engineer from Indonesia. 10+ years of experience in web development.
 ### ☪️ Ayah of the Day
 
 <!-- AYAHADAY:START -->
-<sub>_The Romans_</sub><br>
-**Surah Ar-Rum** (30: 50)
+<sub>_The Moon_</sub><br>
+**Surah Al-Qamar** (54: 40)
 
-> See then the impact of Allah’s mercy: how He gives life to the earth after its death! Surely That ˹same God˺ can raise the dead. For He is Most Capable of everything.
+> And We have certainly made the Quran easy to remember. So is there anyone who will be mindful?
 
-— Rajab 19, 1448H
+— Rajab 20, 1448H
 <!-- AYAHADAY:END -->
 
 ### 📚 Recent Blog Posts
